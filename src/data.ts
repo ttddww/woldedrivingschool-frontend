@@ -216,34 +216,3 @@ export const faqs = [
     a: "Give 12 hours notice in your dashboard or by phone and we will move the lesson at no extra charge.",
   },
 ];
-
-// export const school = {
-//   name: 'Wolde Driving School',
-//   tagline: 'Professional driving instruction in Alexandria, Virginia',
-//   phone: '703-398-9915',
-//   phoneHref: 'tel:+17033989915',
-//   email: 'woldedrivingschool@gmail.com',
-//   emailHref: 'mailto:woldedrivingschool@gmail.com',
-//   addressLines: ['5412 Bradford Ct Apt 230', 'Alexandria, VA 22311'],
-//   address: '5412 Bradford Ct Apt 230, Alexandria, VA 22311',
-//   mapsUrl: 'https://maps.google.com/?q=5412+Bradford+Ct+Apt+230+Alexandria+VA+22311',
-//   logo: '/images/logo.png',
-// } as const
-
-// export const images = {
-//   hero: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&q=80',
-//   lesson: 'https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1200&q=80',
-//   teen: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80',
-//   adult: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80',
-//   parking: 'https://images.unsplash.com/photo-1471479917193-f009552562ae?auto=format&fit=crop&w=1200&q=80',
-//   road: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
-//   classroom: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80',
-//   city: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80',
-// }
-
-// export function money(cents: number, currency = 'usd') {
-//   return new Intl.NumberFormat('en-US', {
-//     style: 'currency',
-//     currency: currency.toUpperCase(),
-//   }).format(cents / 100)
-// }

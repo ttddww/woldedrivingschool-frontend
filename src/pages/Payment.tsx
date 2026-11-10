@@ -126,7 +126,7 @@ export default function Payment() {
             <label>
               Amount
               <select name="amount" value={amountType} onChange={(e) => setAmountType(e.target.value)}>
-                <option value="deposit">40% deposit</option>
+                <option value="deposit">50% deposit</option>
                 <option value="full">Pay in full</option>
                 <option value="balance">Remaining balance</option>
               </select>
