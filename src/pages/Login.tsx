@@ -76,6 +76,10 @@ export default function Login() {
             <p className="meta">
               New student? <Link to="/register">Create an account</Link>
             </p>
+            <p className="meta">
+              Forgot your password?{" "}
+              <Link to="/forgot-password">Reset your password</Link>
+            </p>
           </form>
         </div>
       </section>
