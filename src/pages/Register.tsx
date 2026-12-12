@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { api } from "../api";
 import { Link, useNavigate } from "react-router-dom";
 import PageHero from "../components/PageHero";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../context/useAuth";
 import { ClipLoader } from "react-spinners";
 
 
@@ -291,100 +291,3 @@ export default function Register() {
   );
 }
 
-// import { useState, type FormEvent } from 'react'
-// import { Link, useNavigate } from 'react-router-dom'
-// import PageHero from '../components/PageHero'
-// import { courses } from '../data'
-// import { useAuth } from '../context/AuthContext'
-
-// export default function Register() {
-//   const { register } = useAuth()
-//   const navigate = useNavigate()
-//   const [error, setError] = useState<string | null>(null)
-
-//   async function onSubmit(e: FormEvent<HTMLFormElement>) {
-//     e.preventDefault()
-//     const data = new FormData(e.currentTarget)
-//     const password = String(data.get('password'))
-//     const confirm = String(data.get('confirm'))
-//     if (password.length < 6) {
-//       setError('Use at least 6 characters for your password.')
-//       return
-//     }
-//     if (password !== confirm) {
-//       setError('Passwords do not match.')
-//       return
-//     }
-//     const err = await register({
-//       firstName: String(data.get("firstName")),
-//       lastName: String(data.get("lastName")),
-//       email: String(data.get("email")),
-//       password: String(data.get("password")),
-//       phone: String(data.get("phone")),
-//       courseId: String(data.get("courseId") || "") || undefined,
-//     });
-//     if (err) {
-//       setError(err)
-//       return
-//     }
-//     navigate('/dashboard')
-//   }
-
-//   return (
-//     <>
-//       <PageHero
-//         title="Registration"
-//         subtitle="Create your student account, pick a course, then pay the deposit when you are ready."
-//         image="/images/hero-lesson.jpg"
-//       />
-//       <section className="section">
-//         <div className="container" style={{ maxWidth: 560 }}>
-//           <form className="form form-card" onSubmit={onSubmit}>
-//             {error && <div className="alert error">{error}</div>}
-//             <label>
-//               First Name
-//               <input name="firstName" required />
-//             </label>
-//             <label>
-//               Last Name
-//               <input name="lastName" required />
-//             </label>
-//             <label>
-//               Email
-//               <input type="email" name="email" required />
-//             </label>
-//             <label>
-//               Phone
-//               <input name="phone" required />
-//             </label>
-//             <label>
-//               Course interest
-//               <select name="courseId">
-//                 <option value="">I will choose later</option>
-//                 {courses.map((c) => (
-//                   <option key={c.id} value={c.id}>
-//                     {c.name}
-//                   </option>
-//                 ))}
-//               </select>
-//             </label>
-//             <label>
-//               Password
-//               <input type="password" name="password" required />
-//             </label>
-//             <label>
-//               Confirm password
-//               <input type="password" name="confirm" required />
-//             </label>
-//             <button className="btn btn-gold" type="submit">
-//               Create account
-//             </button>
-//             <p className="meta">
-//               Already registered? <Link to="/login">Log in</Link>
-//             </p>
-//           </form>
-//         </div>
-//       </section>
-//     </>
-//   );
-// }

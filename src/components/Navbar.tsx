@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom'
 import { school } from '../data'
-import { useAuth } from '../context/AuthContext'
+import { useAuth } from "../context/useAuth";
 
 export default function Navbar({ open, setOpen }: { open: boolean; setOpen: (v: boolean) => void }) {
   const { user, logout } = useAuth()

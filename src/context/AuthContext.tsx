@@ -56,7 +56,8 @@ type AuthContextValue = {
   enroll: (courseId: string) => Promise<void>;
 };
 
-const AuthContext = createContext<AuthContextValue | null>(null);
+// const AuthContext = createContext<AuthContextValue | null>(null);
+export const AuthContext = createContext<AuthContextValue | null>(null);
 
 const SESSION_KEY = "wolde-session";
 
@@ -261,12 +262,3 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 
-export function useAuth() {
-  const context = useContext(AuthContext);
-
-  if (!context) {
-    throw new Error("useAuth must be used inside AuthProvider");
-  }
-
-  return context;
-}

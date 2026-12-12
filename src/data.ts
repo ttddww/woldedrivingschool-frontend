@@ -81,8 +81,8 @@ export const courses: Course[] = [
     ],
   },
   {
-    id: "defensive",
-    name: "Driving Course",
+    id: "behind-the-wheel",
+    name: "Behind the Wheel Course",
     level: "Licensed drivers",
     lessons: 7,
     hours: 7,

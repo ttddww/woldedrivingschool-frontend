@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react'
 import PageHero from '../components/PageHero'
 import { courses, instructors, school } from '../data'
 import { api } from '../api'
-import { useAuth } from '../context/AuthContext'
+import { useAuth } from "../context/useAuth";
 
 export default function Book() {
   const [ok, setOk] = useState(false)
