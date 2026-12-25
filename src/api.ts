@@ -4,6 +4,7 @@ const base =
   (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, "") ||
   "";
 
+
 // TOKEN MANAGEMENT
 export function getToken(): string | null {
   return localStorage.getItem(TOKEN_KEY);
