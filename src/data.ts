@@ -103,7 +103,7 @@ export const courses: Course[] = [
     lessons: 7,
     hours: 7,
     price: 350,
-    image: "/images/office-front.jpg",
+    image: "/images/car-fleet.jpg",
     summary:
       "Polish maneuvers the examiner cares about and calm test-day nerves.",
     includes: [

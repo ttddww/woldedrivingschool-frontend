@@ -32,7 +32,7 @@ export default function Home() {
           <h2>Courses that match where you are</h2>
           <p className="lead">Pick a package, meet your instructor, and practice in dual-control cars.</p>
           <div className="grid-3">
-            {courses.slice(0, 3).map((c) => (
+            {courses.slice(3, 6).map((c) => (
               <article className="card" key={c.id}>
                 <img className="cover" src={c.image} alt={c.name} />
                 <div className="card-body">
